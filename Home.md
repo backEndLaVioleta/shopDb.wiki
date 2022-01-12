@@ -1,0 +1,12 @@
+### Welcome to the shopDb wiki!
+
+#### 12/01/21
+
+Creation of the Nest skeleton
+
+    * One entity
+    * Swagger configuration
+    * Creation of entity product
+
+
+
