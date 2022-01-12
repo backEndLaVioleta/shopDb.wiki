@@ -7,6 +7,7 @@ Creation of the Nest skeleton
   * One entity
   * Swagger configuration
   * Creation of entity product
+  * Creation DTOS using decorators TypeOrm
 
 
 
