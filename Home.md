@@ -4,9 +4,9 @@
 
 Creation of the Nest skeleton
 
-    * One entity
-    * Swagger configuration
-    * Creation of entity product
+  * One entity
+  * Swagger configuration
+  * Creation of entity product
 
 
 
